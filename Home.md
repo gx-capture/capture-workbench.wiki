@@ -10,4 +10,4 @@
 | [[工作計畫]] | 可以開始的工作、各 epic 的子 issue 依賴圖、不屬於 epic 的 issue |
 | [[架構總覽]] | Nx 專案、runtime 上下文與 UI 模組的依賴圖 |
 
-生成時間：2026-12-17T08:54:52.515Z・來源 commit：[`3b449d0`](https://github.com/gx-capture/capture-workbench/commit/3b449d0cd31a2a7a750bdba4b9ec2250d6beb716)
+生成時間：2026-12-18T20:18:58.049Z・來源 commit：[`e44158f`](https://github.com/gx-capture/capture-workbench/commit/e44158f5c180124d73c8fbcd73dcaefb8f36b946)
